@@ -1,0 +1,13 @@
+create a repo 
+upload existing files- click here to upload 
+upload dockerfile, greatest.java, jenkins file
+copy the repo link
+
+Open Jenkins, create new item "exp19"
+Pipeline Job
+NEXT -> Discard old builds then 5, 5
+enable poll scm and change none to git
+paste repository url
+change master to main
+then save and build
+check console output
